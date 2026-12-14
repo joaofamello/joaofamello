@@ -43,21 +43,19 @@ Build. Learn. Analyze. Secure.
 
 ## `$ ls tech-stack/`
 
-### Backend Engineering
 
-<div>
+<div align=center>
+<h3>Backend Engineering</h3> 
 <img src="https://skillicons.dev/icons?i=java,spring,python,go,nodejs,express&theme=dark" />
 </div>
 
-### Frontend & Development
-
-<div>
+<div align=center>
+<h3>Frontend & Development</h3> 
 <img src="https://skillicons.dev/icons?i=js,ts,react,html,css&theme=dark" />
 </div>
 
-### Databases & Infrastructure
-
-<div>
+<div align=center>
+<h3>Databases & Infrastructure</h3>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,linux,git,github&theme=dark" />
 </div>
 
@@ -65,7 +63,7 @@ Build. Learn. Analyze. Secure.
 
 ## `$ cat interests.md`
 
-<table>
+<table align=center>
 <tr>
 <td width="50%" valign="top">
 
