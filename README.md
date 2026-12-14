@@ -46,7 +46,7 @@ Build. Learn. Analyze. Secure.
 
 <div align=center>
 <h3>Backend Engineering</h3> 
-<img src="https://skillicons.dev/icons?i=java,spring,python,go,nodejs,express&theme=dark" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,go,nodejs,nest,express&theme=dark" />
 </div>
 
 <div align=center>
