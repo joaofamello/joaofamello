@@ -1,5 +1,3 @@
-# João Francisco
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,50:0F3B57,100:06B6D4&text=JO%C3%83O%20FRANCISCO&fontColor=E0F2FE&fontSize=48&fontAlignY=45&desc=BACKEND%20ENGINEERING%20%7C%20CYBERSECURITY&descAlignY=65&descSize=15&animation=fadeIn" width="100%" />
